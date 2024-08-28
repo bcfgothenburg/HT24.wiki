@@ -26,9 +26,10 @@ To explore different databases and tools, you will be using data from the Severe
 
 To have a better insight of the genomic organization of ``SARS-CoV-2``, _Wu, Fan et al._ compared this new virus to 2  representative members of the same taxonomic genus (Betacoronavirus). One associated with humans: ``SARS-CoV Tor2`` and the other associated with bats ``bat SL-CoVZC45``.
 
-Go to [NCBI](https://www.ncbi.nlm.nih.gov/) and using the accession numbers of these sequences (**AY274119.3** for SARS-CoV Tor2 and **MG772933.1** for bat SL-CoVZC45) answer the following questions. 
+Go to [NCBI](https://www.ncbi.nlm.nih.gov/) and use the accession numbers of these sequences (**AY274119.3** for SARS-CoV Tor2 and **MG772933.1** for bat SL-CoVZC45) to find the corresponding ``Nucleotide sequence`` hit. Click on it to display the ``GenBank`` report and answer the following questions. 
 
->Q1. How long are ``SARS-CoV Tor2`` and ``SL-CoVZC45`` genomes?
+
+>Q1. How long are ``SARS-CoV Tor2`` and ``SL-CoVZC45`` genomes? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -51,7 +52,7 @@ MG772933.1 - Bat SARS-like coronavirus isolate bat-SL-CoVZC45, complete genome -
 
 
 
->Q2. Which country reported each sequence?
+>Q2. Which country reported each sequence? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -65,7 +66,7 @@ MG772933.1 - China
 ![](masters_bioinf_6.png)
 </details><br>-->
 
->Q3. For each genome, How many proteins do they seem to have? Which ones are the three longest ones? Hint: you can click on the ``Protein`` link under **Related information** or you can click on ``Graphics`` under the **name of the sequence** for a more visual inspection)
+>Q3. For each genome, How many proteins do they seem to have? Which ones are the three longest ones? Hint: you can click on the ``Protein`` link under **Related information** or you can click on ``Graphics`` under the **name of the sequence** for a more visual inspection). Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -162,7 +163,7 @@ Go to the **Graphic Summary** tab, you can see how sequences aligned all the way
 
 Go to the  **Alignments** tab:
 
->Q5. How similar are both sequences? Are there any gaps?
+>Q5. How similar are both sequences? Are there any gaps? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -176,7 +177,7 @@ gaps: 299/29981(0%)
 
 Go to the  **Dot Plot** tab:
 
->Q6. Which sequence is depicted in the X-axis? What can you conclude from this graph?
+>Q6. Which sequence is depicted in the X-axis? What can you conclude from this graph? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -202,7 +203,7 @@ Gaps: 147/29926(0%)
 
 This text is from the _Wu F. et al._ paper: _"WHCV was most closely related to the bat coronavirus SL-CoVZC45 with 82.3% amino acid identity (and around 77.2% amino acid identity to SARS-CoV)"_
 
->Q7. Did your analysis give similar results? Why?
+>Q7. Did your analysis give similar results? Why? 
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -234,7 +235,7 @@ You will see the entire genomic sequence displayed, where every red box is a pre
 ![](masters_bioinf_21.png)
 </details><br>-->
 
->Q8. How many ORFS were found?
+>Q8. How many ORFS were found? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -244,7 +245,7 @@ You will see the entire genomic sequence displayed, where every red box is a pre
 ```
 </details><br>-->
 
->Q9. How many nucleotides are there in the longest and shortest ORF? Hint: You can order the table below the visualization by clicking on the headers
+>Q9. How many nucleotides are there in the longest and shortest ORF? Include a screenshot. Hint: You can order the table below the visualization by clicking on the headers
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -259,7 +260,7 @@ ORF9 13218 nt| 4405 aa
 
 Compare these ORFs with the three longest proteins from ``SARS-CoV Tor2`` and the ``bat SL-CoVZC45``, you made a note on them when we inspected the genome of these viruses:
 
->Q10. Which ORFs from ``SARS-CoV-2`` correspond to these three longest proteins? From which strand and Frame are they transcribed?
+>Q10. Which ORFs from ``SARS-CoV-2`` correspond to these three longest proteins? From which strand and Frame are they transcribed? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -360,7 +361,7 @@ Now you can see all the different frames and the actual sequence, with a summary
 
 </details><br>-->
 
->Q11. How many ORFs were found by sixpack?
+>Q11. How many ORFs were found by sixpack? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -379,7 +380,7 @@ Click on the **Tool Output** tab, here you will have each ORF in FASTA format
 
 </details><br>-->
 
->Q12. Which ORF codes for the ``spike protein``?
+>Q12. Which ORF codes for the ``spike protein``? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -447,7 +448,7 @@ No because we could've used blastx, which takes a nucleotide sequence, translate
 </details><br>-->
 
 
->Q16. Based on the description of the matching sequences, what is the name of our protein? Make a note of the Sequence ID of the best matching sequence.
+>Q16. Based on the description of the matching sequences, what is the name of our protein? Make a note of the Sequence ID of the best matching sequence.  Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -463,7 +464,7 @@ P0DTC2
 
 Go to the **Graphic Summary** tab:
 
->Q17. Are all the sequences covering the entire length of our protein sequence?
+>Q17. Are all the sequences covering the entire length of our protein sequence?  Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -493,7 +494,7 @@ It is a true hit, blast is a local alignment so it doesn't look to match the ent
 
 Go to the **Taxonomy** tab:
 
->Q19. Are the sequences found afecting only human?
+>Q19. Are the sequences found afecting only human?  Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -507,7 +508,7 @@ No, blast allow us to identify other organisms (when using an inclusive db), thu
 
 
 
->Q20. Are all the sequences from viruses infecting the respiratory system?
+>Q20. Are all the sequences from viruses infecting the respiratory system?  Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -540,7 +541,7 @@ We will use this file later on.
 
 Go to [UniProt](https://www.uniprot.org/) and use the sequence ID from the best hit we got (you made a note under the Functional annotation with BLAST) and search the database. _We could've blasted the protein as well_:
 
->Q21. What is the UniProt ID for this sequence?
+>Q21. What is the UniProt ID for this sequence?  Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -567,7 +568,7 @@ SPIKE_SARS2 attaches and fuses the virus to the human cell via the ACE2 receptor
 
 Go to the **Family & Domains** section. 
 
->Q23. Which domain/region is the responsible for the virus binding to the human cell? _Hint: Browse the table under **Features**_
+>Q23. Which domain/region is the responsible for the virus binding to the human cell? _Hint: Browse the table under **Features**._  Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -606,7 +607,7 @@ Go to [Clustal Omega](https://www.ebi.ac.uk/Tools/msa/clustalo/), another servic
 </details><br>-->
 
 
-In the **Alignments** tab, you will see already some differences between the sequences (in terms of length and aminoacid identity). If you click on **Show Colors** it may be easier to see similarities and differences.
+In the **Alignments** tab, you will see already some differences between the sequences (in terms of length and aminoacid identity). 
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -616,8 +617,8 @@ In the **Alignments** tab, you will see already some differences between the seq
 
 Now, let's download the alignment file so we can use it in a third party tool:
 
-* Click on the **Download Alignment File** tab
-* Save the file as ``spike_proteins.clustal_num``
+* Click on the **Result Files** tab
+* Save the "Alignment in CLUSTAL format with base/residue numbering" file as ``spike_proteins.clustal_num``
 
 
 Go to the **Phylogenetic Tree** tab. Here you will see the graphical representation of the alignment:
@@ -672,7 +673,7 @@ Try the following color schemes:
 * ``Colour`` -> ``Percentage Identity``<br>
   Here you can see how each column is colored according to the percentage of the residues that agree with the consensus sequence.
 
->Q25. Is there any particular region(s) where the percentage of Identity is evidently high?
+>Q25. Is there any particular region(s) where the percentage of Identity is evidently high? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -700,7 +701,7 @@ maybe in the second part of the protein
   * Yellow-> Prolines
   * Cyan-> Aromatic
 
->Q26. Is there any particular region(s) where a specific residue category is more evidentt?
+>Q26. Is there any particular region(s) where a specific residue category is more evident?  Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -722,7 +723,7 @@ maybe at the end were several columns are hydrophobic, at the beginning of the s
 * ``Colour`` -> ``Hydrophobicity``<br>
   This is color scale, where the most hydrophobic residues are colored red, while the most hydrophilic are colored blue
 
->Q27. Is there any particular region(s) that are highly hydrophobic/hydrophilic?
+>Q27. Is there any particular region(s) that are highly hydrophobic/hydrophilic? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -775,7 +776,7 @@ In **Extended Data Fig. 7** from the _Wu F. et al._ paper, a partial alignment o
 Let's identify the 2 motifs in our alignment. You could use ``Select`` -> ``Find``, to search for short aminoacid patterns. **Note: have in mind that the sequences the authors used to create the alignment are different from our sequences, so the positions of these key aminoacids/motifs will NOT be the same**
 
 
->Q28. In which sequences did you find the patterns? Are these conserved in other taxonomic groups?
+>Q28. In which sequences did you find the patterns? Are these conserved in other taxonomic groups? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -813,7 +814,7 @@ To visualize the spike protein structure, go to [PDB](https://www.rcsb.org). Sea
 </details><br>-->
 
 
->Q29. Which method was used to elucidate this structure?
+>Q29. Which method was used to elucidate this structure? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -826,7 +827,7 @@ x ray difraction
 </details><br>-->
 
 
-Under **Macromolecules**, there are 2 molecules listed, one is the ``ACE2 receptor`` and the other is the RBD region of the ``spike protein``. These are depicted i the 3D View, the ``ACE2 receptor`` is the orange structure and the ``spike protein`` is in green.
+Under **Macromolecules**, there are 2 molecules listed, one is the ``ACE2 receptor`` and the other is the RBD region of the ``spike protein``. These are depicted in the 3D View, the ``ACE2 receptor`` is the orange structure and the ``spike protein`` is in green.
 
 
 <!--<details>
@@ -835,7 +836,7 @@ Under **Macromolecules**, there are 2 molecules listed, one is the ``ACE2 recept
 ![](masters_bioinf_68.png)
 </details><br>-->
   
->Q30. Some molecules/reagents are necessary when the 3D structure of molecules are elucidated. In our case, there are four small molecules included in the solution containing the spike protein. List them
+>Q30. Some molecules/reagents are necessary when the 3D structure of molecules are elucidated. In our case, there are four small molecules included in the solution containing the spike protein. Which are they? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -848,7 +849,7 @@ Under **Macromolecules**, there are 2 molecules listed, one is the ``ACE2 recept
 </details><br>-->
 
 
-Go to the **3D View** tab. ``ACE2`` is depicted in green while the RBD portion in the ``spike protein`` is in purple.
+Go to the **Structure** tab. ``ACE2`` is depicted in green while the RBD portion in the ``spike protein`` is in purple.
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -871,7 +872,7 @@ If you zoom in, you will also see the other molecules and their interactions, de
   This will highlight the residue in the structure view
 * Check all the residues
 
->Q31. Do all the residues interact with ``ACE2``?
+>Q31. Do all the residues interact with ``ACE2``?  Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -901,7 +902,7 @@ Go to the [NCBI Virus](https://www.ncbi.nlm.nih.gov/labs/virus/vssi/#/) portal.
 
 Under the ``Refine Results`` menu (to your left)
 
-* Locate **Proteins**
+* Locate **Has Proteins**
     * Click on the ``+`` sign
     * Type ``surface glycoprotein`` 
     * Select the suggestion: ``surface glycoprotein``
@@ -920,15 +921,15 @@ Under the ``Refine Results`` menu (to your left)
 </details><br>-->
 
 
-All these sequences (more than 1,000,000) are from patients from different countries (``Geographic Regions``) that have been obtained from different tissues or fluids (``Isolation Sources``) at different time points (``Collection Date``). To make this easier (and quicker!) select around 20-30 sequences as follows:
+All these sequences (more than 1,000,000) are from patients from different countries (``Geographic Regions``) that have been obtained from different tissues or fluids (``Isolation Sources``) at different time points (``Collection Date``). To make this easier (and quicker!) do the following:
 
 * Define what you want to compare, for instance, you may be interested in how the spike protein differs in samples from:
-    * lung vs placenta, or
-    * swabs done in Asia vs Oceania, or
-    * oronasopharynx in Egypt through time, etc!
-* Using the ``Refine Results`` menu, select your samples
-    * At least 3 groups and at least 4 sequences per group, for a total of 20-30 sequences
-    * In a text file, make note of the protein accession numbers of your selected sequences
+    * lung vs placenta vs blood **(Tissue/Specimen/Source)**, or
+    * swabs done in Asia vs Oceania vs Benin **(Geographic Region)**, or
+    * oronasopharynx in Egypt through time **(Collection Date)**
+* Using the ``Refine Results`` menu, select your samples according to your criteria. Make sure to have:
+    * At least 3 groups and at least 4 sequences per group
+* In a text file, make note of the protein accession numbers of your selected sequences
 
 
 
@@ -956,7 +957,7 @@ Once you have selected all your sequences:
 
 * Check that under the **Protein** tab you get the correct number of proteins to download
 * Select all the proteins 
-* Click on the ``Download`` drop down menu (at the top of the page)
+* Click on the ``Download`` drop down menu (at the top left of the page)
 * Under **Sequence data (FASTA format)** select ``Protein`` 
 * Select ``Download Selected Records``
 * Select ``Build custom``
@@ -979,7 +980,7 @@ Now you are ready to investigate the phylogenetic relationship of your selected 
 
 
 
->Q32. What is your interpretation of the phylogenetic tree? Does it make sense?
+>Q32. What is your interpretation of the phylogenetic tree? Does it make sense? Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
@@ -991,9 +992,9 @@ Now you are ready to investigate the phylogenetic relationship of your selected 
 
 </details><br>-->
 
->Q33. Are there any mutations in any of the 2 motifs involved in the interaction with human ``ACE2`` ? (``GGNYN`` AND ``YQAGSTPCNGVEGF``)
+>Q33. Are there any mutations in any of the 2 motifs involved in the interaction with human ``ACE2`` ? (``GGNYN`` AND ``YQAGSTPCNGVEGF``). Include a screenshot
 
->Q34. Are there a lot of differences among your sequences? or are they fairly similar?
+>Q34. Are there a lot of differences among your sequences? or are they fairly similar?. Include a screenshot
 
 <!--<details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
