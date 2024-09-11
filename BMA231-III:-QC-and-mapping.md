@@ -61,14 +61,14 @@ You will be using [Galaxy](https://usegalaxy.eu/).
 * Click on ``Start``
      <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_2_2022.png" width="60%">
+        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_2_2022.png">
       </details>
 
 * Wait until the data has been uploaded
   * You will see that both of your jobs were added on the ``History panel``
        <details>
           <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_3_2022.png" width="20%">
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_3_2022.png" >
        </details>
 
 # Fastq files QC
@@ -87,12 +87,12 @@ The first thing to do when you receive data is to check its quality. [FastQC](ht
    * Click ``Run Tool``
         <details>
           <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_7_2024.png" width="60%">
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_7_2024.png" >
         </details>
 * You will see how the jobs are queued and run in the ``History panel``
      <details>
        <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>  
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_7a_2022.png" width="40%">
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_7a_2022.png">
      </details>
 
 For each sample, there will be 2 results:
@@ -103,7 +103,7 @@ For each sample, there will be 2 results:
    * Click on the ``eye icon`` to have a look
         <details>
            <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-           <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_8.png" width="60%">
+           <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_8.png" >
          </details> 
 
 2. And the other labeled as **RawData**: ``FastQC on data X: RawData``
@@ -130,7 +130,7 @@ We could check each file individually, however it is time consuming and thus it 
   * Click ``Run Tool``
     <details>
       <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-      <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_15_2024.png" width="60%">
+      <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_15_2024.png" >
     </details>
 
 
@@ -143,7 +143,7 @@ There are 2 results:
    * As you can see all the samples are now summarized in one single report. Handy when you need to analyze several samples
      <details>
        <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_9a_2022.png" width="60%">
+       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_9a_2022.png" >
 </details>
 
 
@@ -189,7 +189,7 @@ offers both quality and adapter trimming as well as quality control.
    * Click ``Run Tool``
      <details>
        <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_11_2024.png" width="60%">
+       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_11_2024.png" >
      </details>
 
 >Q2. Why did we select a ``paired-end`` library?
@@ -215,7 +215,7 @@ Overlap with adapter sequence required to trim a sequence: 1
 Maximum allowed error rate: 0.1
 Discard reads that became shorter than length N: 20
 ```
-<img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_12.png" width="60%">
+<img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_12.png" >
 
 
 </details><br>
@@ -238,7 +238,7 @@ Now, let's compare statistics from before and after the filtering step:
      * Click ``Run Tool``
        <details>
          <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_14a_2024.png" width="60%">
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_14a_2024.png" >
        </details>
 
 2. Run MultiQC
@@ -255,7 +255,7 @@ Now, let's compare statistics from before and after the filtering step:
      * Click ``Run Tool``
        <details>
           <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-          <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_14b_2024.png" width="60%">
+          <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_14b_2024.png" >
        </details>
 
 >Q4. What differences do you see between the raw files and the filtered ones?
@@ -292,7 +292,7 @@ aligning short reads. ``BWA mem`` is one of the algorithms that can be used.
    * Click ``Run Tool``
      <details>
        <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_22_2023.png" width="60%">
+       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_22_2024.png">
      </details>
 
 You will get 1 output file: ``Map with BWA-MEM on data X: (mapped reads in BAM format)``
@@ -305,7 +305,7 @@ You will get 1 output file: ``Map with BWA-MEM on data X: (mapped reads in BAM f
      * The second part is the detailed information of how each read is mapped to the genome
        <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_22a_2022.png" width="60%">
+        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_22a_2022.png">
        </details>
 
 ## STAR - aligner for RNA samples
@@ -327,7 +327,7 @@ There are several short read aligners that can handle the non-contiguous transcr
    * Click ``Run Tool``
      <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_rna_map_22_2023.png" width="60%">
+        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_rna_map_22_2024.png" >
      </details>
 
 
@@ -338,7 +338,7 @@ You will get 3 output files:
      * Click on the ``eye icon`` to have a look
        <details>
          <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_rna_map_23_2022.png" width="60%">
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_rna_map_23_2022.png" >
        </details>
 
 
@@ -348,7 +348,7 @@ You will get 3 output files:
    * Click on the ``eye icon`` to have a look
      <details>
        <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_rna_map_24_2022.png" width="60%"> 
+       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_rna_map_24_2022.png" > 
      </details>
 
 
@@ -358,7 +358,7 @@ You will get 3 output files:
      You will see the alignment data, or at least part of it. <br>
       <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_rna_map_25a_2022.png" width="60%">
+        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_rna_map_25a_2022.png" >
       </details>
 
 
@@ -377,14 +377,14 @@ Since it is difficult to visualize this data, let's create first some statistics
    * Click ``Run Tool``
        <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_25_2024.png" width="60%">
+        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_25_2024.png">
        </details>
 
    * You will get 2 output files labeled as: ``Samtools flagstat on data X``
    * Click on the ``eye icon`` and have a look
      <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_26_2022.png" width="60%">
+        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_26_2022.png" >
      </details>
 
 2. ``idxstats``
@@ -398,14 +398,14 @@ Since it is difficult to visualize this data, let's create first some statistics
    * Click ``Run Tool``
      <details>
        <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_27_2024.png" width="60%">
+       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_27_2024.png" >
      </details>
    
    * You will get 2 output file labeled as: ``Samtools idxstats on data X``
    * Click on the ``eye icon`` to have a look
      <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_28_2022.png" width="60%">
+        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_28_2022.png" >
      </details><br>
 
 
@@ -435,14 +435,14 @@ Let's use ``MultiQC`` to gather all these statistics:
   * Click ``Run Tool``
     <details>
       <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-      <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_29_2024.png" width="40%">
+      <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_29_2024.png">
     </details><br>
 
 Inspect the ``MultiQC`` report briefly and answer the following:
 
 <details>
 <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-<img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_30_2022.png" width="40%">
+<img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_30_2022.png" >
 </details>
 
 >Q5. Is the percentage of mapped sequences acceptable?
@@ -460,7 +460,7 @@ it is difficult to get the exact numbers in multiqc however, they are so similar
 
 
 >Q6. Looking at the XY counts, can you determine if your samples are from a female or a male? Have a look at the following graph for comparison:
-<img src="https://github.com/bcfgothenburg/Images/blob/master/masters_rna_33.png" width="60%">
+<img src="https://github.com/bcfgothenburg/Images/blob/master/masters_rna_33.png" >
 
 <details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
