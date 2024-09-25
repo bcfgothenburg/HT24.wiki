@@ -45,7 +45,7 @@
    list.files()
    ```
 
->Q. How many files/directories do you have?
+>Q1. How many files/directories do you have?
 <details>
 <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -281,7 +281,7 @@ Now that you have some practice, let's start analyzing some more complex data.
 * Use the following functions with `exp` as argument, to explore the data and answer the corresponding questions 
   * `head()`
   * `tail()` 
-    >Q. What is the difference between `head()` and `tail()`
+    >Q2. What is the difference between `head()` and `tail()`
       <details>
       <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -311,7 +311,7 @@ Now that you have some practice, let's start analyzing some more complex data.
       </details>
 
   * `dim()` 
-    >Q. What information do you get with `dim()`
+    >Q3. What information do you get with `dim()`
       <details>
       <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -324,7 +324,7 @@ Now that you have some practice, let's start analyzing some more complex data.
       </details>
 
   * `str()`
-    >Q. Looking at the output from `str()`, which variables are numerical?
+    >Q4. Looking at the output from `str()`, which variables are numerical?
       <details>
       <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -341,7 +341,7 @@ Now that you have some practice, let's start analyzing some more complex data.
       </details>
 
   * `summary()`
-    >Q. From the `summary()` results, how much does the heaviest animal weight? what is the mean life expectancy of our group of animals?
+    >Q5. From the `summary()` results, how much does the heaviest animal weight? what is the mean life expectancy of our group of animals?
       <details>
       <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -439,7 +439,7 @@ First, we would need to select those animals that live at least 10 years and the
        ```
      </details>
 
-     >Q. Which animals did you get?
+     >Q6. Which animals did you get?
      <details>
        <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -475,7 +475,7 @@ First, we would need to select those animals that live at least 10 years and the
       ```
      </details>
 
-     >Q. How many of these long living animals are considered not to be common pets?
+     >Q7. How many of these long living animals are considered not to be common pets?
      <details>
        <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -716,7 +716,7 @@ This file has proteomic data from 3 samples grown in low oxygen conditions and 3
      ```
   </details>
 
-   >Q. Each row is a protein, how many are we going to analyze?
+   >Q8. Each row is a protein, how many are we going to analyze?
      <details>
      <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -737,7 +737,7 @@ In this example, there are proteins without expression values (common in a prote
      > # removing NA values
      > dat <- dat %>% drop_na
      ```
-   >Q. How many NA values did you remove? Hint: use `dim()`
+   >Q9. How many NA values did you remove? Hint: use `dim()`
      <details>
      <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -786,7 +786,7 @@ A boxplot shows locality, spread and skewness of numerical data and R has a basi
      <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_r_5_2023.png" width="60%"></p>
     </details>
 
-   >Q. What is plotted in the x and y-axis?
+   >Q10. What is plotted in the x and y-axis?
      <details>
      <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -843,7 +843,7 @@ A boxplot shows locality, spread and skewness of numerical data and R has a basi
      <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_r_8_2023.png" width="60%"></p>
      </details>
 
-     >Q. What do you conclude from the boxplot?
+     >Q11. What do you conclude from the boxplot?
      <details>
      <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -909,7 +909,7 @@ A histogram shows the distribution of the data points. This graph is widely used
      <img src="https://github.com/bcfgothenburg/Images/blob/master/master_r_12_2023.png" width="60%"></p>
     </details>
 
-   >Q. Do you think our data is normally distributed? Here some examples of different distributions
+   >Q12. Do you think our data is normally distributed? Here some examples of different distributions
      <p  align="center">
      <img src="https://github.com/bcfgothenburg/Images/blob/master/histogram.png" width="60%"></p>
 
@@ -1097,7 +1097,7 @@ At this point, we can see that there samples form two clusters. If we add the sa
      <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_r_19_2023.png" width="60%"></p>
     </details>
 
-     >Q. Explain the code: `text(pc_comp[1:3,1], pc_comp[1:3,2], colnames(expr_data_log)[1:3], col=sample_colors[1:3], pos=4)` 
+     >Q13. Explain the code: `text(pc_comp[1:3,1], pc_comp[1:3,2], colnames(expr_data_log)[1:3], col=sample_colors[1:3], pos=4)` 
    <details>
      <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -1365,7 +1365,7 @@ Let's identify the statistically significant changes by running the following co
 [1] 39
 ```
 
->Q.Why are there less statistically significant changes when we filter our data based on FDR?
+>Q14. Why are there less statistically significant changes when we filter our data based on FDR?
 
 * Save the indexes of the proteins that passed our threshold in a variable called `sig`
 
@@ -1435,7 +1435,7 @@ A different visualization of the results is a volcano plot. This graph displays 
    <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_r_22_2023.png" width="60%"></p>
 </details>
 
->Q. There are some proteins depicted as red dots, what does that mean? Are these proteins also plotted in the heatmap?
+>Q15. There are some proteins depicted as red dots, what does that mean? Are these proteins also plotted in the heatmap?
 
 # Data grouping
 
@@ -1602,7 +1602,7 @@ Let's create a pie chart using `ggplot()` to visualize this information. Run:
    <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_r_27_2023.png" width="60%"></p>
    </details>
 
->Q. Make a pie chart using `Smoking` instead of `gender`
+>Q16. Make a pie chart using `Smoking` instead of `gender`
 <details>
 <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -1691,7 +1691,7 @@ Run this code, line by line so you understand what data we are retrieving:
 > intersect(nonSmokers,metastasis)
 ```
 
->Q. How many `Runs` are shared between `Non smokers` and individuals with `metastasis`?
+>Q17. How many `Runs` are shared between `Non smokers` and individuals with `metastasis`?
 <details>
 <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
@@ -1755,7 +1755,7 @@ Let's look at the `age` distribution and generate a histogram. Run the following
 <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_r_33_2023.png" width="60%"></p>
 </details>
 
->Q. What is `binwidth`?
+>Q18. What is `binwidth`?
 <details>
 
 ```r
@@ -1784,7 +1784,7 @@ ANS = The number of bars of the histogram
 <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_r_35_2023.png" width="60%"></p>
 </details>
 
->Q. What can you conclude from this graph?
+>Q19. What can you conclude from this graph?
 
 
 
