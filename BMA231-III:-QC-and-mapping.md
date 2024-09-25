@@ -471,7 +471,7 @@ Since the X and Y chromosome share some sequence similarity, we will always have
 to both chromosomes (unless you set the algorithms to unique hits). However males will have a larger
 portion of mapping reads. In this example the first sample is a male and the second a female.
 
-Taking this into account, our samples seem to be females
+Taking this into account, our samples seem to be males
 ```
 
 </details><br>
