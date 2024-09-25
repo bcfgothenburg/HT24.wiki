@@ -466,7 +466,12 @@ it is difficult to get the exact numbers in multiqc however, they are so similar
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
 ```{console}
-seem to be females
+This graph, is an example of how to visually distinguish (allegedly) between female and male. 
+Since the X and Y chromosome share some sequence similarity, we will always have some reads mapping
+to both chromosomes (unless you set the algorithms to unique hits). However males will have a larger
+portion of mapping reads. In this example the first sample is a male and the second a female.
+
+Taking this into account, our samples seem to be females
 ```
 
 </details><br>
