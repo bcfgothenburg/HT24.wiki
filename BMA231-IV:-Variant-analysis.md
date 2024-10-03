@@ -378,7 +378,7 @@ We can set up thresholds on different statistics like sequencing depth, allele b
 5057 for sample A
 7269 for sample B 
 ```
-  <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_19_2024png" width="100%">  
+  <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_19_2024.png" width="100%">  
 </details>
 
 
