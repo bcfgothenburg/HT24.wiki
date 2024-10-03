@@ -133,14 +133,14 @@ For this part, you will be using [Galaxy](https://galaxyproject.eu/).
    <details>
      <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
-     <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_3_2024.png" width="60%">      
+     <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_3_2024.png" width="100%">      
     </details>
 
 * Wait until the data has been uploaded
    * You will see that the three files were added on the ``History panel`` 
      <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_4_2024.png" width="20%">      
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_4_2024.png" width="50%">      
 </details>
 
 
@@ -148,7 +148,7 @@ For this part, you will be using [Galaxy](https://galaxyproject.eu/).
 You will see that there are more chromosomes than the canonical ones (chr1..chrX). To make the calculations easier let's remove them.
      <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_4a_2024.png" width="20%">      
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_4a_2024.png" width="50%">      
 </details>
 
 * Search for ``Samtools view``  in the ``Tools panel``
@@ -165,7 +165,7 @@ You will see that there are more chromosomes than the canonical ones (chr1..chrX
 
      <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_4b_2024.png" width="20%">      
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_4b_2024.png" width="100%">      
 </details>
 
 
@@ -185,7 +185,7 @@ When dealing with variant calling, an important step is to identify possible PCR
 
      <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_6_2024.png" width="40%">      
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_6_2024.png" width="100%">      
      </details>
 
 You will get 1 output file per alignment: ``RmDup on data X``
@@ -198,7 +198,7 @@ If you compare the alignments, you will see that the only difference is the amou
 
 <details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-    <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_7.png" width="40%">      
+    <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_7.png" width="60%">      
 </details>
 
 ## Realignment with BamLeftAlign
@@ -219,7 +219,7 @@ When calling indels, it is important to homogenize the positional distribution o
 
     <details>
       <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_8_2024.png" width="40%">      
+        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_8_2024.png" width="100%">      
     </details>
 
 You will get 1 output file per alignment: ``BamLeftAlign on data X``
@@ -249,7 +249,7 @@ You will get 1 output file per alignment: ``BamLeftAlign on data X``
   * Click **Execute**
     <details>
       <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_10_2024.png" width="40%">      
+        <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_10_2024.png" width="100%">      
       </details>
 
 You will get 1 output file per alignment: ``FreeBayes on data x (variants)``
@@ -261,9 +261,9 @@ You will get 1 output file per alignment: ``FreeBayes on data x (variants)``
      * The second part is the detailed information of each one of the variants found
         <details>
           <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-            <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_46a.png" width="60%">      
+            <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_46a.png" width="100%">      
             <hr>
-            <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_46b.png" width="60%">       
+            <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_46b.png" width="100%">       
         </details>
 
 
@@ -301,7 +301,7 @@ First, upload the ``GRCh30_90.bed`` file which contains only the canonical chrom
 
    <details>
      <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_14.png" width="40%">      
+       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_14.png" width="100%">      
 </details>
 
   * Click on the ``eye icon``<br>
@@ -309,7 +309,7 @@ First, upload the ``GRCh30_90.bed`` file which contains only the canonical chrom
 
     <details>
       <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_15.png" width="20%">      
+       <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_15.png" width="100%">      
 </details>
 
 
@@ -330,7 +330,7 @@ Then, we select only the variants that are within the canonical chromosomes with
   
        <details>
           <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-          <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_16_2023.png" width="40%">   
+          <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_16_2023.png" width="100%">   
      </details>
 -->
 
@@ -366,7 +366,7 @@ We can set up thresholds on different statistics like sequencing depth, allele b
 
        <details>
          <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_18_2024.png" width="40%">  
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_18_2024.png" width="100%">  
        </details>
     
 >Q6. How many variants did you end up with? _Hint: Click on the process name_
@@ -378,7 +378,7 @@ We can set up thresholds on different statistics like sequencing depth, allele b
 5057 for sample A
 7269 for sample B 
 ```
-  <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_19_2024png" width="40%">  
+  <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_19_2024png" width="100%">  
 </details>
 
 
@@ -414,7 +414,7 @@ Now we need to annotate our variants in terms of genomic context, aminoacid chan
 
     <details>
       <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>  
-      <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_20.png" width="40%">  
+      <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_20.png" width="100%">  
 </details>
 
 
@@ -426,7 +426,7 @@ Once the annotations are done, click on ``View results``
 
 <details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-  <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_51.png" width="40%">  
+  <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_dna_51.png" width="100%">  
 </details>
 
 >Q7. How many variants were processed for each sample? Where are most of the variants located within the genome for each sample? Which type of ``coding consequences`` are more common in each sample? 
