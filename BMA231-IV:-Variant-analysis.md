@@ -140,7 +140,7 @@ For this part, you will be using [Galaxy](https://galaxyproject.eu/).
    * You will see that the three files were added on the ``History panel`` 
      <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_4_2024.png" width="50%">      
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_4_2024.png" width="100%">      
 </details>
 
 
@@ -148,7 +148,7 @@ For this part, you will be using [Galaxy](https://galaxyproject.eu/).
 You will see that there are more chromosomes than the canonical ones (chr1..chrX). To make the calculations easier let's remove them.
      <details>
         <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_4a_2024.png" width="50%">      
+         <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_4a_2024.png" width="100%">      
 </details>
 
 * Search for ``Samtools view``  in the ``Tools panel``
@@ -198,7 +198,7 @@ If you compare the alignments, you will see that the only difference is the amou
 
 <details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
-    <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_7.png" width="60%">      
+    <img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_7.png" width="100%">      
 </details>
 
 ## Realignment with BamLeftAlign
