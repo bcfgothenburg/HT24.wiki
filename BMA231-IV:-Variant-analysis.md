@@ -1513,7 +1513,8 @@ intersect(A_mutations_poly, B_mutations_poly)
 
 ```{console}
 [1] "11:85725351-85725351|C|SYTL2|D/G|-"
-[2] "11:88309301-88309301|C|CTSC|Y/C|-" ```
+[2] "11:88309301-88309301|C|CTSC|Y/C|-"
+ ```
 </details>
 
 
