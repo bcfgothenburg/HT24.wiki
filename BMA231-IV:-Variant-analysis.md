@@ -543,7 +543,7 @@ B
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
 ```{console}
-# A tibble: 7,267 x 41
+# A tibble: 7,269 x 41
    `#Uploaded_variati~` Location Allele Consequence IMPACT SYMBOL Gene  Feature_type Feature BIOTYPE EXON  INTRON HGVSc HGVSp cDNA_position
    <chr>                <chr>    <chr>  <chr>       <chr>  <chr>  <chr> <chr>        <chr>   <chr>   <chr> <chr>  <chr> <chr> <chr>        
  1 .                    11:8029~ A      intergenic~ MODIF~ -      -     -            -       -       -     -      -     -     -            
@@ -556,7 +556,7 @@ B
  8 .                    11:8029~ G      TF_binding~ MODIF~ -      -     MotifFeature ENSM00~ -       -     -      -     -     -            
  9 .                    11:8029~ C      regulatory~ MODIF~ -      -     RegulatoryF~ ENSR00~ enhanc~ -     -      -     -     -            
 10 .                    11:8029~ C      regulatory~ MODIF~ -      -     RegulatoryF~ ENSR00~ enhanc~ -     -      -     -     -            
-# ... with 7,257 more rows, and 26 more variables: CDS_position <chr>, Protein_position <chr>, Amino_acids <chr>, Codons <chr>,
+# ... with 7,259 more rows, and 26 more variables: CDS_position <chr>, Protein_position <chr>, Amino_acids <chr>, Codons <chr>,
 #   Existing_variation <chr>, DISTANCE <chr>, STRAND <chr>, FLAGS <chr>, SYMBOL_SOURCE <chr>, HGNC_ID <chr>, MANE_SELECT <chr>,
 #   MANE_PLUS_CLINICAL <chr>, TSL <chr>, APPRIS <chr>, REFSEQ_MATCH <chr>, REFSEQ_OFFSET <chr>, GIVEN_REF <chr>, USED_REF <chr>,
 #   BAM_EDIT <chr>, SIFT <chr>, PolyPhen <chr>, MOTIF_NAME <chr>, MOTIF_POS <chr>, HIGH_INF_POS <chr>, MOTIF_SCORE_CHANGE <chr>,
@@ -575,7 +575,7 @@ B
 yes
 
 5057 vs 5057 sampleA
-7267 vs 7267 sampleB
+7269 vs 7269 sampleB
 ```
 
 </details>
@@ -629,7 +629,7 @@ B %>%
 ```
 
 ```{console}
-[1] 7267
+[1] 7269
 ```
 </details>
 
@@ -676,7 +676,7 @@ B %>%
 # A tibble: 1 x 2
   CHROM N_mutations
   <chr>       <int>
-1 11           7267
+1 11           7269
 ```
 </details>
 
@@ -693,21 +693,20 @@ unique(c(A$Consequence,B$Consequence))
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
 
 ```{console}
-[1] "intergenic_variant"
-[2] "regulatory_region_variant"
-[3] "TF_binding_site_variant"
-[4] "upstream_gene_variant"
-[5] "intron_variant,non_coding_transcript_variant"
-[6] "downstream_gene_variant"
-[7] "non_coding_transcript_exon_variant"
-[8] "3_prime_UTR_variant"
-[9] "intron_variant"
-[10] "missense_variant"
-[11] "5_prime_UTR_variant"
-[12] "synonymous_variant"
-[13] "splice_polypyrimidine_tract_variant,splice_region_variant,intron_variant,non_coding_transcript_variant"
-[14] "splice_region_variant,intron_variant"
-[15] "splice_acceptor_variant,splice_polypyrimidine_tract_variant,coding_sequence_variant,intron_variant"    
+ [1] "intergenic_variant"                                                                                    
+ [2] "regulatory_region_variant"                                                                             
+ [3] "TF_binding_site_variant"                                                                               
+ [4] "upstream_gene_variant"                                                                                 
+ [5] "intron_variant,non_coding_transcript_variant"                                                          
+ [6] "downstream_gene_variant"                                                                               
+ [7] "non_coding_transcript_exon_variant"                                                                    
+ [8] "3_prime_UTR_variant"                                                                                   
+ [9] "intron_variant"                                                                                        
+[10] "missense_variant"                                                                                      
+[11] "5_prime_UTR_variant"                                                                                   
+[12] "synonymous_variant"                                                                                    
+[13] "splice_region_variant,splice_polypyrimidine_tract_variant,intron_variant,non_coding_transcript_variant"
+[14] "splice_region_variant,splice_polypyrimidine_tract_variant,intron_variant"  
 ```
 </details>
 
@@ -779,22 +778,22 @@ A_tmp %>%
 
 ```{console}
 # A tibble: 14 × 2
-   Consequence                       N_variants
-   <chr>                                  <int>
- 1 3_prime_UTR_variant                       16
- 2 5_prime_UTR_variant                        1
- 3 TF_binding_site_variant                    8
- 4 downstream_gene_variant                  107
- 5 intergenic_variant                      1528
- 6 intron_variant                          2269
- 7 intron_variant,non_coding_transc…        854
- 8 missense_variant                          14
- 9 non_coding_transcript_exon_varia…         20
-10 regulatory_region_variant                129
-11 splice_region_variant,splice_pol…          1
-12 splice_region_variant,splice_pol…          1
-13 synonymous_variant                         6
-14 upstream_gene_variant                    103
+   Consequence                                         N_variants
+   <chr>                                                    <int>
+ 1 3_prime_UTR_variant                                         16
+ 2 5_prime_UTR_variant                                          2
+ 3 TF_binding_site_variant                                      8
+ 4 downstream_gene_variant                                    105
+ 5 intergenic_variant                                        1477
+ 6 intron_variant                                            2406
+ 7 intron_variant,non_coding_transcript_variant               764
+ 8 missense_variant                                            13
+ 9 non_coding_transcript_exon_variant                          17
+10 regulatory_region_variant                                  140
+11 splice_region_variant,splice_polypyrimidine_tract_…          1
+12 splice_region_variant,splice_polypyrimidine_tract_…          1
+13 synonymous_variant                                           6
+14 upstream_gene_variant                                      101
 ```
 </details>
 
@@ -814,7 +813,7 @@ B_tmp
 ```
 
 ```{console}
-# A tibble: 7,267 x 2
+# A tibble: 7,269 x 2
    Consequence               Sample
    <chr>                     <chr> 
  1 intergenic_variant        B     
@@ -827,7 +826,7 @@ B_tmp
  8 TF_binding_site_variant   B     
  9 regulatory_region_variant B     
 10 regulatory_region_variant B     
-# ... with 7,257 more rows
+# ... with 7,259 more rows
 ```
 
 ```r
@@ -838,21 +837,21 @@ B_tmp %>%
 
 ```{console}
 # A tibble: 13 × 2
-    Consequence                       N_variants
-    <chr>                                  <int>  
- 1 3_prime_UTR_variant                       24  
- 2 5_prime_UTR_variant                        3  
- 3 TF_binding_site_variant                   10  
- 4 downstream_gene_variant                  120  
- 5 intergenic_variant                      2155  
- 6 intron_variant                          3370  
- 7 intron_variant,non_coding_transc…       1230  
- 8 missense_variant                          14  
- 9 non_coding_transcript_exon_varia…         31 
-10 regulatory_region_variant                169 
-11 splice_region_variant,splice_pol…          1 
-12 synonymous_variant                         7 
-13 upstream_gene_variant                    134
+   Consequence                                         N_variants
+   <chr>                                                    <int>
+ 1 3_prime_UTR_variant                                         24
+ 2 5_prime_UTR_variant                                          4
+ 3 TF_binding_site_variant                                     10
+ 4 downstream_gene_variant                                    119
+ 5 intergenic_variant                                        2086
+ 6 intron_variant                                            3573
+ 7 intron_variant,non_coding_transcript_variant              1092
+ 8 missense_variant                                            13
+ 9 non_coding_transcript_exon_variant                          23
+10 regulatory_region_variant                                  186
+11 splice_region_variant,splice_polypyrimidine_tract_…          1
+12 synonymous_variant                                           7
+13 upstream_gene_variant                                      131
 ```
 </details>
 
@@ -932,16 +931,17 @@ table(A %>%
 ```{console}
                         Sample
 BIOTYPE                     A
-  -                      1480
-  CTCF_binding_site        23
-  enhancer                 73
-  lncRNA                  842
+  -                      1485
+  CTCF_binding_site        15
+  enhancer                 86
+  lncRNA                  798
   miRNA                     2
-  misc_RNA                167
-  open_chromatin_region    20
-  protein_coding         2446
+  misc_RNA                 29
+  open_chromatin_region    35
+  promoter                  1
+  protein_coding         2589
   TF_binding_site           3
-  transcribed_pseudogene    1
+  transcribed_pseudogene   14
 ```
 </details>
 
@@ -959,16 +959,17 @@ A_tmp
 
 ```{console}
                   BIOTYPE Sample Freq
-1                       -      A 1480
-2       CTCF_binding_site      A   23
-3                enhancer      A   73
-4                  lncRNA      A  842
+1                       -      A 1485
+2       CTCF_binding_site      A   15
+3                enhancer      A   86
+4                  lncRNA      A  798
 5                   miRNA      A    2
-6                misc_RNA      A  167
-7   open_chromatin_region      A   20
-8          protein_coding      A 2446
-9         TF_binding_site      A    3
-10 transcribed_pseudogene      A    1
+6                misc_RNA      A   29
+7   open_chromatin_region      A   35
+8                promoter      A    1
+9          protein_coding      A 2589
+10        TF_binding_site      A    3
+11 transcribed_pseudogene      A   14
 ```
 </details>
 
@@ -1030,17 +1031,18 @@ table(B %>%
 
                         Sample
 BIOTYPE                     B
-  -                      2116
-  CTCF_binding_site        37
-  enhancer                 96
-  lncRNA                 1153
+  -                      2096
+  CTCF_binding_site        20
+  enhancer                115
+  lncRNA                 1136
   miRNA                     1
-  misc_RNA                248
-  open_chromatin_region    28
+  misc_RNA                 32
+  open_chromatin_region    48
   promoter                  1
-  protein_coding         3580
+  protein_coding         3790
+  snoRNA                    7
   TF_binding_site           2
-  transcribed_pseudogene    5
+  transcribed_pseudogene   21
 ```
 
 ```r
@@ -1052,17 +1054,18 @@ B_tmp
 
 ```{console}
                   BIOTYPE Sample Freq
-1                       -      B 2116
-2       CTCF_binding_site      B   37
-3                enhancer      B   96
-4                  lncRNA      B 1153
+1                       -      B 2096
+2       CTCF_binding_site      B   20
+3                enhancer      B  115
+4                  lncRNA      B 1136
 5                   miRNA      B    1
-6                misc_RNA      B  248
-7   open_chromatin_region      B   28
+6                misc_RNA      B   32
+7   open_chromatin_region      B   48
 8                promoter      B    1
-9          protein_coding      B 3580
-10        TF_binding_site      B    2
-11 transcribed_pseudogene      B    5
+9          protein_coding      B 3790
+10                 snoRNA      B    7
+11        TF_binding_site      B    2
+12 transcribed_pseudogene      B   21
 ```
 
 ```r
@@ -1102,7 +1105,7 @@ A %>%
 <details>
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
  
- ![](https://github.com/bcfgothenburg/Images/blob/master/masters_exome_25.png)
+ ![](https://github.com/bcfgothenburg/Images/blob/master/masters_exome_25_2024.png)
 
 </details>
 
@@ -1130,7 +1133,7 @@ A %>%
   <summary><font color="SteelBlue"><i>Click here for output</i></font></summary>
  
 ```{console}
-[1] 2446 out of 5057
+[1] 2589 out of 5057
 ```
 </details>
 
@@ -1180,7 +1183,7 @@ A_sift
 ```
 
 ```{console}
-[1] 5 out of 5057
+[1] 3 out of 5057
 ```
 
 
@@ -1195,7 +1198,7 @@ A_poly
 ```
  
 ```{console}
-[1] 4 out of 5057
+[1] 3 out of 5057
 ```
 </details>
 
@@ -1213,7 +1216,7 @@ B %>%
 ```
 
 ```{console}
-[1] 3580 out of 7267
+[1] 3790 out of 7267
 ```
 
 ```r
@@ -1225,7 +1228,7 @@ B %>%
 ```
 
 ```{console}
-[1] 14 out of 7267
+[1] 13 out of 7267
 ```
 
 
@@ -1240,7 +1243,7 @@ B_sift
 ```
 
 ```{console}
-[1] 5 out of 7267
+[1] 4 out of 7267
 ```
 
 
@@ -1255,7 +1258,7 @@ B_poly
 ```
  
 ```{console}
-[1] 4 out of 7267
+[1] 3 out of 7267
 ```
 
 We can create a table to compare the results
@@ -1269,7 +1272,7 @@ Table: SIFT vs PolyPhen
 
 | A_sift| B_sift| A_poly| B_poly|
 |------:|------:|------:|------:|
-|      5|      5|      4|      4|
+|      3|      4|      3|      3|
 ```
 </details><br>
 
@@ -1306,14 +1309,12 @@ A_filtered_sift
 ```
 
 ```{console}
-# A tibble: 5 x 5
-  Location             Allele SYMBOL Amino_acids Existing_variation
-  <chr>                <chr>  <chr>  <chr>       <chr>             
-1 11:82853252-82853252 G      PRCP   E/D         -                 
-2 11:85725825-85725825 C      SYTL2  A/G         -                 
-3 11:86409331-86409331 A      CCDC81 I/K         -                 
-4 11:88309301-88309301 C      CTSC   Y/C         -                 
-5 11:89680627-89680627 C      FOLH1B V/A         -                 
+# A tibble: 3 × 5
+  Location           Allele SYMBOL Amino_acids Existing_variation
+  <chr>              <chr>  <chr>  <chr>       <chr>             
+1 11:85725351-85725… C      SYTL2  D/G         -                 
+2 11:85725825-85725… C      SYTL2  A/G         -                 
+3 11:88309301-88309… C      CTSC   Y/C         -                        
 ```
 
 
@@ -1328,13 +1329,12 @@ A_filtered_poly
 ```
 
 ```{console}
-# A tibble: 4 x 5
-  Location             Allele SYMBOL Amino_acids Existing_variation
-  <chr>                <chr>  <chr>  <chr>       <chr>             
-1 11:85725825-85725825 C      SYTL2  A/G         -                 
-2 11:86409331-86409331 A      CCDC81 I/K         -                 
-3 11:88309301-88309301 C      CTSC   Y/C         -                 
-4 11:89680627-89680627 C      FOLH1B V/A         -    
+# A tibble: 3 × 5
+  Location           Allele SYMBOL Amino_acids Existing_variation
+  <chr>              <chr>  <chr>  <chr>       <chr>             
+1 11:85725351-85725… C      SYTL2  D/G         -                 
+2 11:86409331-86409… A      CCDC81 I/K         -                 
+3 11:88309301-88309… C      CTSC   Y/C         -                 
 ```
 
 </details>
@@ -1356,14 +1356,13 @@ B_filtered_sift
 
 
 ```{console}
-# A tibble: 5 x 5
-  Location             Allele SYMBOL  Amino_acids Existing_variation
-  <chr>                <chr>  <chr>   <chr>       <chr>             
-1 11:82853252-82853252 G      PRCP    E/D         -                 
-2 11:85725825-85725825 C      SYTL2   A/G         -                 
-3 11:88309301-88309301 C      CTSC    Y/C         -                 
-4 11:89680627-89680627 C      FOLH1B  V/A         -                 
-5 11:90041372-90041372 A      TRIM49C T/N         -                 
+# A tibble: 4 × 5
+  Location           Allele SYMBOL Amino_acids Existing_variation
+  <chr>              <chr>  <chr>  <chr>       <chr>             
+1 11:85725351-85725… C      SYTL2  D/G         -                 
+2 11:85725825-85725… C      SYTL2  A/G         -                 
+3 11:88309301-88309… C      CTSC   Y/C         -                 
+4 11:90041372-90041… A      TRIM4… T/N         -                       
 ```
 
 ```r
@@ -1376,13 +1375,12 @@ B_filtered_poly
 ```
 
 ```{console}
-# A tibble: 4 x 5
-  Location             Allele SYMBOL  Amino_acids Existing_variation
-  <chr>                <chr>  <chr>   <chr>       <chr>             
-1 11:85725825-85725825 C      SYTL2   A/G         -                 
-2 11:88309301-88309301 C      CTSC    Y/C         -                 
-3 11:89680627-89680627 C      FOLH1B  V/A         -                 
-4 11:90041372-90041372 A      TRIM49C T/N         -           
+# A tibble: 3 × 5
+  Location           Allele SYMBOL Amino_acids Existing_variation
+  <chr>              <chr>  <chr>  <chr>       <chr>             
+1 11:85725351-85725… C      SYTL2  D/G         -                 
+2 11:88309301-88309… C      CTSC   Y/C         -                 
+3 11:90041372-90041… A      TRIM4… T/N         -             
 ```
 </details>
 
@@ -1422,8 +1420,9 @@ A_mutations_sift
 ```
 
 ```{console}
-1] "11:82853252-82853252|G|PRCP|E/D|-"   "11:85725825-85725825|C|SYTL2|A/G|-"  "11:86409331-86409331|A|CCDC81|I/K|-"
-[4] "11:88309301-88309301|C|CTSC|Y/C|-"   "11:89680627-89680627|C|FOLH1B|V/A|-"
+[1] "11:85725351-85725351|C|SYTL2|D/G|-"
+[2] "11:85725825-85725825|C|SYTL2|A/G|-"
+[3] "11:88309301-88309301|C|CTSC|Y/C|-" 
 ```
 
 ```r
@@ -1434,15 +1433,17 @@ B_mutations_sift
 ```
 
 ```{console}
-[1] "11:82853252-82853252|G|PRCP|E/D|-"    "11:85725825-85725825|C|SYTL2|A/G|-"   "11:88309301-88309301|C|CTSC|Y/C|-"   
-[4] "11:89680627-89680627|C|FOLH1B|V/A|-"  "11:90041372-90041372|A|TRIM49C|T/N|-"
+[1] "11:85725351-85725351|C|SYTL2|D/G|-"  
+[2] "11:85725825-85725825|C|SYTL2|A/G|-"  
+[3] "11:88309301-88309301|C|CTSC|Y/C|-"   
+[4] "11:90041372-90041372|A|TRIM49C|T/N|-"
 ```
 
 ```r
 ggvenn(list(A=A_mutations_sift, B=B_mutations_sift), fill_color = c("red", "blue"))
 ```
 
-![](https://github.com/bcfgothenburg/Images/blob/master/masters_exome_27.png)
+![](https://github.com/bcfgothenburg/Images/blob/master/masters_exome_27_2024.png)
 </details>
 
 <details>
@@ -1459,8 +1460,9 @@ A_mutations_poly
 ```
 
 ```{console}
-[1] "11:85725825-85725825|C|SYTL2|A/G|-"  "11:86409331-86409331|A|CCDC81|I/K|-" "11:88309301-88309301|C|CTSC|Y/C|-"  
-[4] "11:89680627-89680627|C|FOLH1B|V/A|-"
+[1] "11:85725351-85725351|C|SYTL2|D/G|-" 
+[2] "11:86409331-86409331|A|CCDC81|I/K|-"
+[3] "11:88309301-88309301|C|CTSC|Y/C|-"
 ```
 
 ```r
@@ -1471,15 +1473,16 @@ B_mutations_poly
 ```
 
 ```{console}
-[1] "11:85725825-85725825|C|SYTL2|A/G|-"   "11:88309301-88309301|C|CTSC|Y/C|-"    "11:89680627-89680627|C|FOLH1B|V/A|-" 
-[4] "11:90041372-90041372|A|TRIM49C|T/N|-"
+[1] "11:85725351-85725351|C|SYTL2|D/G|-"  
+[2] "11:88309301-88309301|C|CTSC|Y/C|-"   
+[3] "11:90041372-90041372|A|TRIM49C|T/N|-"
 ```
 
 ```r
 ggvenn(list(A=A_mutations_poly, B=B_mutations_poly), fill_color = c("green", "purple"))
 ```
 
-![](https://github.com/bcfgothenburg/Images/blob/master/masters_exome_28.png)
+![](https://github.com/bcfgothenburg/Images/blob/master/masters_exome_28_2024.png)
 
 </details>
 
@@ -1499,8 +1502,9 @@ intersect(A_mutations_sift, B_mutations_sift)
 ```
 
 ```{console}
-[1] "11:82853252-82853252|G|PRCP|E/D|-"   "11:85725825-85725825|C|SYTL2|A/G|-"  "11:88309301-88309301|C|CTSC|Y/C|-"  
-[4] "11:89680627-89680627|C|FOLH1B|V/A|-"
+[1] "11:85725351-85725351|C|SYTL2|D/G|-"
+[2] "11:85725825-85725825|C|SYTL2|A/G|-"
+[3] "11:88309301-88309301|C|CTSC|Y/C|-" 
 ```
 
 ```r
@@ -1508,12 +1512,12 @@ intersect(A_mutations_poly, B_mutations_poly)
 ```
 
 ```{console}
-[1] "11:85725825-85725825|C|SYTL2|A/G|-"  "11:88309301-88309301|C|CTSC|Y/C|-"   "11:89680627-89680627|C|FOLH1B|V/A|-"
-```
+[1] "11:85725351-85725351|C|SYTL2|D/G|-"
+[2] "11:88309301-88309301|C|CTSC|Y/C|-" ```
 </details>
 
 
-From this result, you should end up with 3 or 4 candidate genes when using ``PolyPhen`` or ``SIFT``, respectively (``CTSC``, ``FOLH1B``, ``SYTL2`` and  ``PRCP``).
+From this result, you should end up with 2 candidate genes when using ``PolyPhen`` or ``SIFT``, respectively (``CTSC``, ``SYTL2``).
 
 The next step would be to read about these genes and try to find a connection to the disease, in our case, to *PLS*. Once we have justified some of those genes to be causative, then we would do some experimental validations to prove that tehse candidate variants are indeed responsible for *PLS*. 
 
@@ -1528,6 +1532,6 @@ In our case, ``CTSC 88309301`` is the mutation we are looking for! (hope you got
 
 
 
-_Developed by Marcela Dávila, Jari Martikainen and Björn Andersson, 2021. Updated by Marcela Dávila, 2023_
+_Developed by Marcela Dávila, Jari Martikainen and Björn Andersson, 2021. Updated by Marcela Dávila, 2023. Updated by Marcela Dávila, 2024_
 
 
