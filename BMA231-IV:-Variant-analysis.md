@@ -276,7 +276,7 @@ You will get 1 output file per alignment: ``FreeBayes on data x (variants)``
 11 802 for sample A
 12 031 for sample B 
 ```
-<img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_11_2024.png" width="40%">      
+<img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_11_2024.png" width="100%">      
 </details>
 
 
@@ -343,7 +343,7 @@ Then, we select only the variants that are within the canonical chromosomes with
 11,965 for sample A
 12,101 for sample B 
 ```
-<img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_17_2024.png" width="40%">  
+<img src="https://github.com/bcfgothenburg/Images/blob/master/masters_exome_17_2024.png" width="100%">  
 </details>
 
 
