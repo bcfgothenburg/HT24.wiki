@@ -83,10 +83,16 @@ Due to limit in time, we will be working with data from chr11 (so some results m
    * The reference genome is under the ``db`` directory
 
 
-* Run `AddOrReplaceReadGroups` from ``picard`` using the following parameters (you can more if you want!):
+* Run `AddOrReplaceReadGroups` from ``picard``: 
+
+  ```sh
+   % java -jar /apps/bio/software/picard/3.0.0/picard.jar AddOrReplaceReadGroups -h
+   ```   
+
+using the following parameters (you can more if you want!):
    ```sh
    -I             -> YOUR_SAMPLE.bwa.bam 
-   -O             -> YOUR_SAMPLE.rg.sort.bwa.bam 
+   -O             -> YOUR_SAMPLE.bwa.sort.rg.bam 
    -SM            -> AS_2 or AS_ctrl 
    -LB            -> TruSeq 
    -PL            -> Illumina 
@@ -101,7 +107,7 @@ Due to limit in time, we will be working with data from chr11 (so some results m
 >Q. What is the mapping rate in the sample (% of mapped reads)? Is it really sequencing data from chr11? 
 
 
-## On-target coverage
+## On-target coverage (OPTIONAL)
 
 Since the data was from a targeted approach, let's inspect the on-target coverage plot. ``GATK``'s ``DepthOfCoverage`` can help us in this task. The tool is labeled as being in BETA version however, this tool has been part of GATK since the beginning and works just fine.
 
@@ -109,7 +115,7 @@ Since the data was from a targeted approach, let's inspect the on-target coverag
    ```sh
    gatk DepthOfCoverage \
       -R db/chr11.fa \
-      -I YOUR_SAMPLE.rg.sort.bwa.bam  \
+      -I YOUR_SAMPLE.bwa.sort.rg.bam  \
       -O YOUR_SAMPLE_NAME.metrics \
       -L chr11.exon.bed \
       --output-format TABLE \
@@ -205,8 +211,8 @@ When dealing with variant calling, an important step is to identify possible PCR
 
 * Run ``MarkDuplicates`` from ``picard`` using (at least) these arguments:
    ```sh
-   -I             -> YOUR_SAMPLE.bwa.sort.fix.bam 
-   -O             -> YOUR_SAMPLE.bwa.sort.fix.mkdup.bam
+   -I             -> YOUR_SAMPLE.bwa.sort.rg.bam 
+   -O             -> YOUR_SAMPLE.bwa.sort.rg.mkdup.bam
    -M             -> YOUR_SAMPLE.metrics 
    --CREATE_INDEX -> TRUE
    ```
@@ -248,7 +254,7 @@ cat title 11 > dbsnp_138.b37.chr11.vcf
 
    ```sh
    -R            -> chr11_reference_file 
-   -I            -> YOUR_SAMPLE.bwa.sort.fix.mkdup.bam 
+   -I            -> YOUR_SAMPLE.bwa.sort.rg.mkdup.bam 
    -O            -> YOUR_SAMPLE.table 
    --known-sites -> THE_VCF_FILE_YOU_JUST_CREATED
    ```
@@ -261,8 +267,8 @@ Now let's correct the scores of the sample.
 
    ```sh
    -R                -> chr11_reference_file 
-   -I                -> YOUR_SAMPLE.bwa.sort.fix.mkdup.bam 
-   -O                -> YOUR_SAMPLE.sort.fix.mkdup.recal.bam  
+   -I                -> YOUR_SAMPLE.bwa.sort.rg.mkdup.bam 
+   -O                -> YOUR_SAMPLE.sort.rg.mkdup.recal.bam  
    --bqsr-recal-file -> THE_TABLE_FILE_YOU_JUST_CREATED 
    ```
 
@@ -271,7 +277,7 @@ Now let's correct the scores of the sample.
 
    ```sh
    -R            -> chr11_reference_file
-   -I            -> YOUR_SAMPLE.bwa.sort.fix.mkdup.recal.bam 
+   -I            -> YOUR_SAMPLE.bwa.sort.rg.mkdup.recal.bam 
    -O            -> YOUR_SAMPLE_after.table
    --known-sites -> dbsnp_138.b37.chr11.vcf 
    ```
