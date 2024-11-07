@@ -507,7 +507,7 @@ Now we need to annotate our variants in terms of genomic context, aminoacid chan
 
 ```
 % # creating a header after inspecting AS_ctrl.gatk.raw.flag.annovar
-%  echo -e "CHR\tSTART\tND\tREF\tALT\tGT\tQUAL\tDP" > header
+%  echo -e "CHR\tSTART\tEND\tREF\tALT\tGT\tQUAL\tDP" > header
 % # adding the header to the file
 % cat header AS_ctrl.gatk.raw.flag.annovar > AS_ctrl.gatk.raw.flag.annovar.fix
 % # merging both files
